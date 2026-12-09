@@ -7,7 +7,7 @@ name = "Leed"
 description.en = "Minimalistic RSS feed aggregator which allows quick and non-intrusive reading of feeds"
 description.fr = "Agrégateur RSS minimaliste qui permet la consultation de flux RSS de manière rapide et non intrusive"
 
-version = "1.15.3~ynh1"
+version = "1.16.2~ynh1"
 
 maintainers = []
 
@@ -57,8 +57,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/LeedRSS/Leed/archive/refs/tags/v1.15.3.tar.gz"
-    sha256 = "a769a10fa6043e847a714428d6f6718f8daeb63042f28980a54f484acfd52f92"
+    url = "https://github.com/LeedRSS/Leed/archive/refs/tags/v1.16.2.tar.gz"
+    sha256 = "f15a3c2420bc3ee50e471a9b8b2ed81f31e9b95b4a4280159af6b1dd72633cd9"
 
     autoupdate.strategy = "latest_github_tag"
     autoupdate.asset = "tarball"
